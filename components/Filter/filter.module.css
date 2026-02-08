@@ -1,6 +1,6 @@
 .filterContainer {
-  width: 924px;
-  margin: 84px auto 56px ;
+  width: 100%;
+  margin: 84px auto 56px;
 }
 
 .filterForm {
@@ -8,6 +8,7 @@
   gap: 16px;
   flex-direction: row;
   align-items: end;
+  justify-content: center;
 }
 
 .label {
@@ -90,4 +91,36 @@
   transition: background-color 1s cubic-bezier(0.075, 0.82, 0.165, 1);
   border-color: transparent;
   outline: transparent;
+}
+
+.brandSelect {
+  width: 204px;
+}
+
+
+:global(.react-select__menu-list) {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+:global(.react-select__menu-list::-webkit-scrollbar-button) {
+  display: none;
+}
+
+:global(.react-select__menu-list::-webkit-scrollbar) {
+  width: 8px;
+  border-radius: 10px;
+  height: 128px;
+  color: lightgray;
+}
+
+:global(.react-select__menu-list::-webkit-scrollbar-thumb) {
+  background-color: #c4c4c4;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+:global(.react-select__menu-list::-webkit-scrollbar-track) {
+  background: transparent;
 }

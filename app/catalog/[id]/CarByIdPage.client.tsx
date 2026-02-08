@@ -37,7 +37,7 @@ export default function Page({ car }: Prop) {
         <div className={css.settingsContainer}>
           <div>
             <h2 className={css.titleSetting}>Rental Conditions:</h2>
-            <ul>
+            <ul className={css.list}>
               {car.rentalConditions.map((car, index) => (
                 <li key={index}>
                   <Image
@@ -53,7 +53,7 @@ export default function Page({ car }: Prop) {
           </div>
           <div>
             <h2>Car Specifications:</h2>
-            <ul>
+            <ul className={css.list}>
               <li>
                 <Image
                   src={"/calendar.svg"}
@@ -84,7 +84,7 @@ export default function Page({ car }: Prop) {
           </div>
           <div>
             <h2>Accessories and functionalities:</h2>
-            <ul>
+            <ul className={css.list}>
               {car.accessories.map((car, index) => (
                 <li key={index}>
                   <Image

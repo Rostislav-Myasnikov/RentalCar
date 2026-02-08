@@ -80,3 +80,24 @@ input:focus {
   resize: none;
   height: 88px;
 }
+
+
+:global(.react-datepicker__header) {
+  background-color: #fff;
+   border-bottom-color: #3470ff;
+}
+
+:global(.react-datepicker__navigation-icon::before) {
+  border-color: #3470ff;
+}
+
+:global(.react-datepicker) {
+  border-color: #3470ff;
+}
+
+:global(.react-datepicker__day--selected),
+:global(.react-datepicker__day--keyboard-selected) {
+  background-color: #3470ff;
+  color: white;
+  border-radius: 50%;
+}
