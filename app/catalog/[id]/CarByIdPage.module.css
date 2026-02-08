@@ -1,0 +1,87 @@
+.pageContainer {
+  display: flex;
+  margin: 84px 120px 104px;
+  gap: 72px;
+}
+
+.imgForm {
+  gap: 40px;
+}
+
+.infoContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  margin-top: 20px;
+}
+
+.carTitile {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 133%;
+  text-align: center;
+}
+
+.id {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  color: gray;
+  margin-left: 16px;
+}
+
+.carDescription {
+  display: flex;
+  align-items: center;
+}
+
+.carDescription p {
+  margin: 0px;
+}
+
+.carDescription p:last-child {
+  margin-left: 16px;
+}
+
+.carDescription img {
+  margin-right: 4px;
+}
+
+.price {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  color: #3470ff;
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+
+.description {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.settingsContainer {
+    margin-top: 68px;
+    display: flex;
+    flex-direction: column;
+    gap: 110px;
+}
+
+.settingsContainer li {
+    align-items: center;
+}
+
+.titleSetting {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+.mainPicture {
+    border-radius: 18px;
+    border: 1px solid #000;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+
+}

@@ -1,0 +1,82 @@
+.formContainer {
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  padding: 32px;
+  width: 640px;
+  height: 488px;
+  padding: 32px;
+  padding-bottom: 0;
+  margin-top: 40px;
+}
+
+.titleForm {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  margin: 0;
+  margin-bottom: 8px;
+}
+
+.descriptionForm {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  color: gray;
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.formButton {
+  margin-top: 24px;
+  border-radius: 12px;
+  padding: 12px 51px;
+  width: 156px;
+  height: 44px;
+  background-color: #3470ff;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.25;
+  color: white;
+  border-color: transparent;
+}
+
+.formButton:active,
+.formButton:focus,
+.formButton:hover {
+  background-color: #0b44cd;
+  transition: background-color 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+    border-color: transparent;
+    outline: transparent;
+
+}
+
+.input,
+.textarea {
+  border-radius: 12px;
+  padding: 12px 20px;
+  width: 576px;
+  height: 48px;
+  background-color: #f7f7f7;
+  border-color: transparent;
+  outline-color: transparent;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.input:active,
+input:focus {
+  border-color: transparent;
+}
+
+.textarea {
+  resize: none;
+  height: 88px;
+}

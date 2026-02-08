@@ -1,0 +1,25 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 24px 120px;
+  background-color: #F2F4F7;
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+}
+
+.navLink {
+  color: #101828;
+  text-decoration-line: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.navLink:hover,
+.navLink:active,
+.navLink:focus {
+  color: #0b44cd;
+}

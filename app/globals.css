@@ -1,0 +1,47 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-manrope: 'Manrope', sans-serif;
+}
+
+body {
+  font-family: var(--font-manrope);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+p {
+  margin: 0;
+}
+
+li {
+  list-style: none;
+  display: flex;
+}
+
+li img {
+  margin-right: 8px;
+}
+
+li p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+ul {
+  padding: 0;
+}

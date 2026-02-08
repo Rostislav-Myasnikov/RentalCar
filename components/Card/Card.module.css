@@ -1,0 +1,64 @@
+.cardLi {
+  flex-direction: column;
+  width: 276px;
+}
+
+.img {
+  background: linear-gradient(
+    180deg,
+    rgba(18, 20, 23, 0.5) 0%,
+    rgba(18, 20, 23, 0.5) 100%
+  );
+  border-radius: 18px;
+}
+
+.cardButton {
+  width: 100%;
+  text-align: center;
+  text-decoration-line: none;
+  color: #fff;
+}
+
+.buttonWrapper {
+  border-radius: 12px;
+  padding: 12px 99px;
+  width: 276px;
+  height: 44px;
+  background-color: #3470ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  padding: 0;
+  margin-top: 28px;
+}
+
+.buttonWrapper:active,
+.buttonWrapper:focus,
+.buttonWrapper:hover {
+  background-color: #0b44cd;
+  transition: background-color 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+  border-color: transparent;
+  outline: transparent;
+}
+
+.carTitle {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.mark {
+  color: #3470ff;
+}
+
+.description {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  color: gray;
+}

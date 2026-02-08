@@ -1,0 +1,93 @@
+.filterContainer {
+  width: 924px;
+  margin: 84px auto 56px ;
+}
+
+.filterForm {
+  display: flex;
+  gap: 16px;
+  flex-direction: row;
+  align-items: end;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  color: gray;
+  margin-bottom: 16px;
+}
+
+.labelInput {
+  display: flex;
+  flex-direction: column;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  color: gray;
+}
+
+.inputContainer {
+  display: flex;
+  margin-top: 16px;
+}
+
+.select,
+.inputFrom,
+.inputTo {
+  border-radius: 12px;
+  padding: 12px 16px;
+  width: 204px;
+  height: 44px;
+  border-color: transparent;
+  background-color: #f7f7f7;
+  color: #101828;
+}
+
+.inputFrom {
+  border-top-right-radius: 0%;
+  border-bottom-right-radius: 0%;
+  border-right: 1px solid lightgrey;
+}
+
+.inputTo {
+  border-bottom-left-radius: 0%;
+  border-top-left-radius: 0%;
+}
+
+.inputFrom:active,
+.inputFrom:hover,
+.inputFrom:focus,
+.inputTo:active,
+.inputTo:hover,
+.inputTo:focus {
+  border-color: transparent;
+  outline: transparent;
+}
+.inputFrom:active,
+.inputFrom:hover,
+.inputFrom:focus {
+  border-right: 1px solid lightgrey;
+}
+
+.button {
+  border-radius: 12px;
+  padding: 12px 51px;
+  width: 156px;
+  height: 44px;
+  background-color: #3470ff;
+  color: #fff;
+  border-color: transparent;
+  cursor: pointer;
+}
+
+.button:active,
+.button:focus,
+.button:hover {
+  background-color: #0b44cd;
+  transition: background-color 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+  border-color: transparent;
+  outline: transparent;
+}
